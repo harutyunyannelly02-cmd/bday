@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffeef2;
+    font-family: sans-serif;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    gap: 40px;            
+    text-align: center;
+    padding: 20px;
+}
+
+.typing-container {
+    display: inline-block;
+}
+
+.typing-container {
+    display: inline-block;
+}
+
+.typing-text {
+    font-family: monospace;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 3px solid #ff4b2b; 
+    font-size: 3rem;
+    margin: 0;
+    color: #333;
+    
+    width: 14ch; 
+    
+    animation: 
+      typing 3.5s steps(14, end) infinite alternate,
+      blink 0.75s step-end infinite;
+}
+
+@keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+@keyframes blink {
+    from, to { border-color: transparent; }
+    50% { border-color: #ff4b2b; }
+}
+
+.heart {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(135deg, #ff416c, #ff4b2b); 
+    transform: rotate(-45deg);
+    box-shadow: 0 10px 30px rgba(255, 65, 108, 0.4);
+    animation: beat 1.2s infinite ease-in-out;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.heart::before {
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: inherit;
+    border-radius: 50%;
+    top: -50px;
+    left: 0;
+}
+
+.heart::after {
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: inherit;
+    border-radius: 50%;
+    top: 0;
+    left: 50px;
+}
+
+@keyframes beat {
+    0% { transform: rotate(-45deg) scale(1); }
+    25% { transform: rotate(-45deg) scale(1.1); }
+    40% { transform: rotate(-45deg) scale(1.05); }
+    60% { transform: rotate(-45deg) scale(1.2); }
+    100% { transform: rotate(-45deg) scale(1); }
+}
+
+.wishes-text {
+    max-width: 450px;
+    font-size: 1.2rem;
+    color: #555;
+    line-height: 1.6;
+    margin-top: 20px;
+}
